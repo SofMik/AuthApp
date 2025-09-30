@@ -1,0 +1,30 @@
+{
+    "a": {
+        "password": "$2y$10$LOG8qsbj66fRZxdc0hjK9OF1hbH1L2gVcFzn7xjO9zl25upHobAma",
+        "role": "regular user"
+    },
+    "vk_user": {
+        "password": "$2y$10$DQ80V8dta0JLo\/5WA0YB2ebjfQukGtz8ZeSl4Xp38Ji1huXj9W.2S",
+        "role": "VK user"
+    },
+    "t": {
+        "password": "$2y$10$m1Qv7jspCITDEuLR7VjVa.aYm3SrXNtiR.VYnSg1ZsH08BxMA\/VpG",
+        "role": "regular user"
+    },
+    "": {
+        "password": "$2y$10$3sxqSSb6mjIQUDH.gMSND.0OwrM1lOXbu7YJj\/SqzS.DI2o1mofMy",
+        "role": "regular user"
+    },
+    "vk-user": {
+        "password": "$2y$10$eNn89bXnRFsaD674TS3OPO55V0YyKhWitfxz3MB5RbsN6P97usCIG",
+        "role": "VK user"
+    },
+    "s": {
+        "password": "$2y$10$fFU0ykCJBV91yP46knCHCu5VA41cESz1YrSQVKqHlZJVKxZe3IJim",
+        "role": "regular user"
+    },
+    "w": {
+        "password": "$2y$10$VQvDIp7CTxTqgPT8yKyd2OJiv4spppwzpfQD6hvJE3HnnpXn6gUKy",
+        "role": "regular user"
+    }
+}
